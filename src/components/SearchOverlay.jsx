@@ -1,0 +1,1 @@
+import{X,Search}from'lucide-react';export default function SearchOverlay({query,setQuery,onClose}){return <div className="search-panel"><Search/><input autoFocus placeholder="Search films, series, genres..." value={query} onChange={e=>setQuery(e.target.value)}/><button onClick={onClose}><X/></button></div>}
